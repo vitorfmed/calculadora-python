@@ -91,6 +91,8 @@ def botao_click(value):
                     label["text"] = zero_decimal(numA / numB)
 
                 limpar_tudo()
+
+        # fazendo a função da raiz quadrada            
         elif value == "√":
             numC = float(label["text"])
             label["text"] = zero_decimal(numC ** 0.5)
